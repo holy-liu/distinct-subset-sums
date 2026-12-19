@@ -2,11 +2,18 @@
 
 **Research draft** · Zhipeng Liu ([@holy-liu](https://github.com/holy-liu)) · AI-assisted
 
-## Three research notes
+## Six research notes
 
 1. [Adjacent averages and distinct subset sums](Proof.md) gives a binary construction and a limitation on two-input averaging circuits.
 2. [A collision criterion and a Catalan classification](Classification.md) characterizes modular collisions in a family of ordered graphs. With at most two forward inputs per vertex, the valid graphs correspond exactly to Dyck paths.
 3. [Overlapping interval averages for distinct digit sums](DigitSums.md) extends the construction to every fixed radix, proves a matching exponent in the restricted graph model and examines what happens at larger indegrees.
+4. [A one-coordinate comparison for rounded flows](Barrier.md) proves a lower bound on the normalized determinant for all valid ordered graphs in the second note, without a bound on forward indegrees.
+5. [Complete adjacent differences and an obstruction to block products](Coverage.md) proves a residue covering property and rules out a particular mixed-radix product. The covering property also applies to some graphs with internal cycles.
+6. [Small cyclic moduli for sums of equally many labels](Finite.md) gives exact finite searches through nine labels and examples with internal cycles.
+
+## Scope of the graph results
+
+In the fourth note, allowing more forward inputs still leaves the exponent at $1/3$ for the ordered graph construction. Its proof uses a chronological order. The same exponent restriction has not been established here for graphs with arbitrary internal cycles. The sixth note studies modular sums on subsets of equal size. Its finite examples do not imply an asymptotic bound for ordinary integer subset sums.
 
 ## Binary subset sums
 
@@ -44,7 +51,7 @@ The draft varies the region swept by adjacent averaging gates, controls expected
 
 ## Reproducibility
 
-Run from the repository root with Python 3.10 or later, with assertions enabled. Only the standard library is required.
+Run from the repository root with Python 3.10 or later, with assertions enabled. The scripts use the standard library except for the exploratory cyclic graph search, which also requires NumPy. The exhaustive C search uses a C23 compiler supporting 192-bit unsigned integers. See [Finite.md](Finite.md) for build commands and the scope of each search.
 
 | Command | Scope | Output |
 | --- | --- | --- |
@@ -52,5 +59,11 @@ Run from the repository root with Python 3.10 or later, with assertions enabled.
 | `python graphs.py 11 10` | Graph classification through 11 vertices and independent collision tests through 10 | [graphs.log](graphs.log) |
 | `python digits.py` | Weighted walks, interval averages, schedule joins and finite digit sums | [digits.log](digits.log) |
 | `python weighted.py` | Weighted rounding, energy bounds and counterexamples | [weighted.log](weighted.log) |
+| `python verify.py` | Backward comparison and intermediate rounding states | [verify.log](verify.log) |
+| `python coverage_check.py` | Residue coverage, signed witnesses and product collisions | [coverage_check.log](coverage_check.log) |
+| `python all_labels.py 8 70 76` | Exact Python search for eight labels | [labels8.log](labels8.log) |
+| `python witnesses.py` | Finite witnesses, cycle examples and log ranges | [witnesses.log](witnesses.log) |
+| `python cyclic.py` | Exploratory enumeration of cyclic graphs through eight vertices | [cyclic.log](cyclic.log) |
+| [C search](search.c) | Nine labels with and without triple pruning | [pruned](check9.log), [unpruned](plain9.log) |
 
 The proof development, writing and code used OpenAI Codex. This is a working draft for review. The finite tests do not verify the asymptotic arguments. There has been no independent peer review or formal verification of these results. No priority or best-known bound is claimed.

@@ -1,0 +1,14 @@
+3 labels modulo 3: 8 subsets checked
+4 labels modulo 6: 16 subsets checked
+5 labels modulo 11: 32 subsets checked
+6 labels modulo 20: 64 subsets checked
+7 labels modulo 39: 128 subsets checked
+8 labels modulo 76: 256 subsets checked
+9 labels modulo 147: 512 subsets checked
+Cyclic example mod 6: all midpoint equations and 6 fixed-point witnesses verified.
+Cyclic example mod 20: all midpoint equations and 20 fixed-point witnesses verified.
+Cyclic example mod 76: all midpoint equations and 76 fixed-point witnesses verified.
+check8.log covers exactly 70 through 76
+check9.log covers exactly 126 through 147
+plain9.log covers exactly 126 through 147
+PASS

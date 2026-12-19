@@ -1,0 +1,4 @@
+All 409113 ordered graphs through r=10: full coverage.
+75543 signed witnesses constructed, every target and t through r=7.
+Explicit collisions verified for 245 products with different lifts.
+PASS

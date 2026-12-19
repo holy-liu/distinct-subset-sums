@@ -1,0 +1,14 @@
+r=3, min q=3, Dyck minimum=3
+r=4, min q=7, Dyck minimum=None
+r=5, min q=11, Dyck minimum=11
+r=6, min q=23, Dyck minimum=None
+r=7, min q=39, Dyck minimum=39
+r=8, min q=81, Dyck minimum=None
+r=9, min q=147, Dyck minimum=147
+r=10, min q=303, Dyck minimum=None
+b=2, r<=10: 409113 graphs, 45107 valid. Verified 483258 tree nodes through r=9
+b=3, r<=9: 46233 graphs, 5914 valid. Verified 555981 tree nodes through r=9
+b=4, r<=8: 5913 graphs, 862 valid. Verified 58436 tree nodes through r=8
+b=5, r<=8: 5913 graphs, 862 valid. Verified 58769 tree nodes through r=8
+b=8, r<=8: 5913 graphs, 862 valid. Verified 58811 tree nodes through r=8
+PASS

@@ -1,0 +1,14 @@
+Example b=2, modulus=91: 11110000 and 00001111 give residue 39
+Example b=3, modulus=5293: 122200000 and 000012112 give residue 1506
+Both radix examples verified for b=2 through 20
+b=2, r<= 9: 46233 graphs, 5890 valid, 22 restricted valid, 5913 independent checks through r=8
+Nonzero energy bound checked at b=2, r=673
+b=3, r<= 9: 46233 graphs, 5914 valid, 22 restricted valid, 873 independent checks through r=7
+Nonzero energy bound checked at b=3, r=1009
+b=4, r<= 9: 46233 graphs, 5914 valid, 22 restricted valid, 153 independent checks through r=6
+Nonzero energy bound checked at b=4, r=1345
+b=5, r<= 9: 46233 graphs, 5914 valid, 22 restricted valid, 153 independent checks through r=6
+Nonzero energy bound checked at b=5, r=1681
+b=8, r<= 9: 46233 graphs, 5914 valid, 22 restricted valid, 33 independent checks through r=5
+Nonzero energy bound checked at b=8, r=2689
+PASS

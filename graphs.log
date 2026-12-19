@@ -1,0 +1,12 @@
+r=2 graphs=1 valid=0 indegree_at_most_two=0 min_q=None restricted_min_q=None witness=None
+r=3 graphs=2 valid=1 indegree_at_most_two=1 min_q=3 restricted_min_q=3 witness=(2, -1)
+r=4 graphs=6 valid=1 indegree_at_most_two=0 min_q=7 restricted_min_q=None witness=(3, 3, -1)
+r=5 graphs=24 valid=6 indegree_at_most_two=2 min_q=11 restricted_min_q=11 witness=(2, 3, 4, -1)
+r=6 graphs=120 valid=21 indegree_at_most_two=0 min_q=23 restricted_min_q=None witness=(3, 3, 4, 5, -1)
+r=7 graphs=720 valid=122 indegree_at_most_two=5 min_q=39 restricted_min_q=39 witness=(2, 3, 6, 5, -1, -1)
+r=8 graphs=5040 valid=708 indegree_at_most_two=0 min_q=81 restricted_min_q=None witness=(2, 4, 7, 6, 6, -1, -1)
+r=9 graphs=40320 valid=5031 indegree_at_most_two=14 min_q=147 restricted_min_q=147 witness=(2, 3, 6, 5, -1, 7, 8, -1)
+r=10 graphs=362880 valid=39217 indegree_at_most_two=0 min_q=303 restricted_min_q=None witness=(3, 3, 4, 7, 6, -1, 8, 9, -1)
+r=11 graphs=3628800 valid=344033 indegree_at_most_two=42 min_q=559 restricted_min_q=559 witness=(2, 3, 6, 5, 8, 7, 10, 9, -1, -1)
+Dyck graph classification through r=11: PASS
+Independent collision comparison through r=10: PASS

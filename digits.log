@@ -1,0 +1,17 @@
+b=2: 196 graph/interval comparisons, 196 modular and 64 padded exhaustions
+b=2: 256 join and insertion checks
+b=3: 196 graph/interval comparisons, 22 modular and 8 padded exhaustions
+b=3: 256 join and insertion checks
+b=4: 196 graph/interval comparisons, 8 modular and 3 padded exhaustions
+b=4: 256 join and insertion checks
+b=5: 196 graph/interval comparisons, 8 modular and 3 padded exhaustions
+b=5: 256 join and insertion checks
+b=8: 196 graph/interval comparisons, 3 modular and 1 padded exhaustions
+b=8: 256 join and insertion checks
+Exact stage b=2, w=481/4, J=1: PASS
+Exact stage b=3, w=289/2, J=2: PASS
+Exact stage b=3, w=641/4, J=3: PASS
+Exact stage b=4, w=511/3, J=2: PASS
+Exact stage b=5, w=769/4, J=3: PASS
+Exact stage b=8, w=2001/7, J=4: PASS
+PASS

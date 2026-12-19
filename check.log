@@ -1,0 +1,11 @@
+Both energy estimates tested on long sweeps at widths 9, 17, 25
+Exhaustive modular label checks on 196 paths of lengths 2 through 13
+Affine identity checked on every path, padded integers checked through length 11
+W=3, depth <= 8, state/depth pairs 108, valid distinguished choices 160
+W=4, depth <= 6, state/depth pairs 825, valid distinguished choices 651
+Checked 729 pairs of half schedules
+Exact one-stage comparison passed for width 96, J=1, epsilon=1/10
+Exact one-stage comparison passed for width 128, J=2, epsilon=1/10
+Exact one-stage comparison passed for width 160, J=3, epsilon=1/10
+Exact one-stage comparison passed for width 256, J=4, epsilon=1/10
+PASS

@@ -1,0 +1,4 @@
+Both energy estimates tested on long sweeps at widths 9, 17, 25
+W=3, depth <= 8, state/depth pairs 108, valid distinguished choices 160
+W=4, depth <= 6, state/depth pairs 825, valid distinguished choices 651
+PASS

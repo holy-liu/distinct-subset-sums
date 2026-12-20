@@ -50,7 +50,7 @@ def direct(q,c,b):
 
 
 def energy(r,q,b):
-    # Multiply (6) by 12 b(b-1) b**(3r)
+    # Multiply (A.1) by 12 b(b-1) b**(3r)
     power=b**r
     assert 12*b*(b-1)*r*q**3 >= power*max(0,power-3*b*q)**2
 
@@ -78,7 +78,7 @@ def run(b,n,limit):
 
 
 def long_sweep(b):
-    # A long walk with a genuinely positive right-hand side of (6).
+    # A long walk with a genuinely positive right-hand side of (A.1).
     width=8
     passes=24*b
     word=(list(range(width))+list(range(width-2,0,-1)))*passes+[0]

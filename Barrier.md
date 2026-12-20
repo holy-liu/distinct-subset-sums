@@ -2,7 +2,7 @@
 
 **Research draft · AI-assisted · Unrefereed · Priority unconfirmed**
 
-This note addresses the unrestricted forward indegree question in Section 4 of [A collision criterion and a Catalan classification](https://github.com/holy-liu/distinct-subset-sums/blob/3a8b2c624337c159557b40042f93c0ad8fdee720/Classification.md). It concerns the graph construction there. The lower bound is **not** asserted for general integer sets with distinct subset sums.
+This note addresses the unrestricted forward indegree question in Section 4 of [A collision criterion and a Catalan classification](Classification.md). It concerns the graph construction there. The lower bound is **not** asserted for general integer sets with distinct subset sums.
 
 ## 1. A deterministic comparison principle
 
@@ -74,7 +74,7 @@ $$
  \liminf r^{1/3}q/2^r\ge24^{-1/3}.
 $$
 
-Combining this with the [adjacent-average construction](https://github.com/holy-liu/distinct-subset-sums/blob/3a8b2c624337c159557b40042f93c0ad8fdee720/Proof.md) pins down the exponent for the graph method, including the case of higher indegrees. With the specific padding in that construction the largest integer is at least $2^t q$ for $n=r+t$. Hence increasing the number of padding digits cannot yield $o(2^n/n^{1/3})$ by this prescription. No assertion about other representations of the residues follows.
+Suppose a padding scheme adds $t$ digits to give $n=r+t$ integers and the largest of them is at least $2^t q$. Dividing by $2^n$ leaves a ratio of at least $q/2^r$. Since $r\le n$, the bound above rules out $o(2^n/n^{1/3})$ for such a scheme. Other representations of the residues remain outside this conclusion.
 
 ## 3. Energy estimate and an extension to larger jumps
 
@@ -121,4 +121,52 @@ $$
 
 On each affected interval, at the point $k$, the maximum of the two bounds is at least the chord of $F$ there, by taking weights $(b-a)/b$ and $a/b$. The chord on the displayed larger interval lies below each of the shorter chords by concavity. Replacing by this one chord preserves the lower bound at all parents. This is precisely the asserted block average. Unchanged levels require no averaging.
 
-For fixed radix $b$, the [weighted rounding criterion](https://github.com/holy-liu/distinct-subset-sums/blob/3a8b2c624337c159557b40042f93c0ad8fdee720/DigitSums.md) supplies the same leaf condition for valid graphs. The running total now counts edge weights, so the jumps are as above with $a=s\bmod b$ when this is nonzero. The destination probabilities sum with weights to $b$ times the value at the current vertex. Thus the comparison and (3) apply with $L=2b-2$ and $u\le q/b^r$. This again rules out an improved power for fixed $b$ at any forward indegree. No bound uniform in a growing radix is claimed.
+For fixed radix $b$, the [weighted rounding criterion](Classification.md#appendix-a-weighted-graphs) supplies the same leaf condition for valid graphs. The running total now counts edge weights, so the jumps are as above with $a=s\bmod b$ when this is nonzero. The destination probabilities sum with weights to $b$ times the value at the current vertex. Thus the comparison and (3) apply with $L=2b-2$ and $u\le q/b^r$. This again rules out an improved power for fixed $b$ at any forward indegree. No bound uniform in a growing radix is claimed.
+
+## Appendix A. Two-input averaging circuits
+
+Fix a finite set of wires. Each gate replaces the two masses on any pair of distinct wires by their average. Start with unit mass at wire 1. Designate one output wire $d$ as distinguished. In the associated Boolean circuit a gate may choose either input bit and copy that bit to both outputs. Starting from the same $e_1$, impose the following condition for **all** choices of the copies.
+
+> Whenever the final vector has any one, its entry at $d$ is one.
+
+When all gates act on adjacent wires and $d=1$, the condition holds because the ones always form a prefix. The next argument applies even when the gates connect nonadjacent wires.
+
+**Reduction to adjacent averages.** Under this condition, a circuit with $r$ gates can be replaced for purposes of its distinguished probability by an adjacent schedule with at most $r$ gates, whose largest final mass equals the original mass at $d$.
+
+*Proof.* At any cut, let $x$ be any reachable forward Boolean vector, and let $y$ be any Boolean vector obtained by starting with $e_d$ at the output and running the remaining gates in reverse order, also copying either input to both outputs. The forward and reverse choices are independent. There cannot be wires $i,j$ with
+
+$$
+ x_i=1,\quad x_j=0,\qquad y_i=0,\quad y_j=1. \tag{A.1}
+$$
+
+Indeed, following the chosen reverse copies from the cut forward to the final time yields two disjoint wire paths, one reaching an ordinary output and one reaching $d$. They cannot encounter the same gate since their reverse bits differ. The forward copies on those paths can therefore keep the respective forward bits unchanged, violating the condition.
+
+If just after a particular gate every attainable reverse vector agrees on its two output wires, delete that gate. This preserves the distinguished probability because the reverse real vector is the mean of reverse Boolean vectors under independent fair choices. It also preserves the Boolean condition. Otherwise a violating forward execution after deletion would yield two disjoint paths through the suffix by tracing its final ordinary one and its distinguished zero back to the cut. Run reverse copying from $e_d$ along these paths. This gives reverse label zero on the path from the ordinary one and reverse label one on the path from the distinguished zero. All other choices can be arbitrary. Since the reverse bits agree on the two gate wires, reinserting the gate can preserve that witness. If one path uses a gate wire, copy its own bit to both. The two paths cannot use both gate wires. This contradicts (A.1) in the original circuit.
+
+Repeat until no such gate remains. Consider a remaining gate acting on $i,j$. Let $p$ be the real forward masses immediately before it. Suppose $p_i>p_\ell>p_j$ for some third wire $\ell$. Fair random copying has expectation $p$, so some execution has $x_i=1,x_\ell=0$, and some possibly different execution has $x_j=0,x_\ell=1$. Copying the first or second input appropriately produces both strict bit orders between either output of the gate and $\ell$. By (A.1) every reverse vector there must agree on both outputs and $\ell$. This contradicts the deletion rule. Hence no mass lies strictly between the two input masses.
+
+Sorting after each step now changes the ordered mass vector by at most one adjacent average. For unequal inputs take the last occurrence of the larger value and the first occurrence of the smaller one. For equal inputs no update is required. The distinguished output is a largest mass by taking expectations in the Boolean condition. This proves the reduction. $\square$
+
+**An elementary energy bound.** For any adjacent schedule of length $r$ started at $e_1$ with final maximum $\delta$, and integer $m\ge1$ with $m\delta<1$,
+
+$$
+ r\ge \frac{m(1-m\delta)^4}{4\delta^2}.
+$$
+
+*Proof.* Consider the tail moment $B(p)=\sum_i(i-m)_+ p_i$. It starts at zero and finishes at least $(1-m\delta)^2/(2\delta)$, since $\sum_{i>j}p_i\ge(1-j\delta)_+$ and summing this over $j\ge m$ dominates the integral on $[m,\infty)$. Updating the pair $i,i+1$ moves mass $u=(p_i-p_{i+1})/2$ one place to the right, increasing $B$ by $u$ if $i\ge m$ and by zero otherwise.
+
+Use the convex function $\phi(x)=x^2$ up to $1/m$, continued by its tangent line above that point. The sum of $\phi$ on the masses starts at most $2/m$ and never increases. If $i\ge m$, both inputs are at most $1/m$ by sortedness and unit mass. The energy drop is then exactly $2u^2$. Thus for the tail updates $\sum u^2\le 1/m$. Cauchy–Schwarz gives $B^2\le r/m$, as required. $\square$
+
+Taking $m=\lfloor 1/(5\delta)\rfloor$ as $\delta\to0$ gives
+
+$$
+ r\delta^3\ge 64/3125-o(1).
+$$
+
+**Consequence.** Write $\delta$ for the final mass on the distinguished wire of an $r$-gate circuit satisfying the Boolean condition. The reduction above followed by Lemma 3 of Section 3 with $L=2$ gives the stronger bound
+
+$$
+ r\delta^3\ge (1-6\delta)_+^2/24 .
+$$
+
+The condition is essential to the reduction. This estimate concerns the designated wire of the specified circuits and imposes no lower bound on arbitrary sets of integers. See [the finite circuit checks](check_circuits.py).

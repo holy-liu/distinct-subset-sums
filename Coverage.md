@@ -2,7 +2,7 @@
 
 **Research draft · AI-assisted · Unrefereed · Priority unconfirmed**
 
-Use the ordered binary graphs in [the classification note](https://github.com/holy-liu/distinct-subset-sums/blob/3a8b2c624337c159557b40042f93c0ad8fdee720/Classification.md). The following property holds even for graphs with arbitrarily many forward inputs and **does not require validity**.
+Use the ordered binary graphs in [the classification note](Classification.md). The following property holds even for graphs with arbitrarily many forward inputs and **does not require validity**.
 
 ## 1. Complete differences
 

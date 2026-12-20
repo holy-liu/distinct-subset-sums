@@ -66,7 +66,7 @@ Each line of C output begins with $n$, the modulus, and a flag indicating that a
 
 ## Cyclic graph examples
 
-The ordered graphs of the [previous classification](https://github.com/holy-liu/distinct-subset-sums/blob/3a8b2c624337c159557b40042f93c0ad8fdee720/graphs.log) have minimum moduli 7, 23, 81 at $n=4,6,8$. Allowing extra edges to point backwards produces the following examples, with zero-based targets and no ordered-graph condition on the direction of the extra edges.
+The ordered graphs of the [previous classification](graphs.log) have minimum moduli 7, 23, 81 at $n=4,6,8$. Allowing extra edges to point backwards produces the following examples, with zero-based targets and no ordered-graph condition on the direction of the extra edges.
 
 | $n$ | Extra targets $h_0,\ldots,h_{n-2}$ | $q$ | Labels in vertex order |
 | --- | --- | ---: | --- |

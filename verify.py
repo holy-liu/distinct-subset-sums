@@ -1,5 +1,4 @@
-"""Run this script next to graphs.py and weighted.py from the cited commit,
-or put that checkout on PYTHONPATH. Integer arithmetic, Python 3.10+.
+"""Run this script next to graphs.py and weighted.py. Integer arithmetic, Python 3.10+.
 """
 from graphs import graphs, numerical, rounding, dyck_graphs
 from weighted import fails, labels

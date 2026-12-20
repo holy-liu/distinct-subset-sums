@@ -1,0 +1,18 @@
+size 5 normalized shapes without affine five, by common triple count {3: 4, 2: 156, 1: 1128}
+size 6 normalized shapes without affine five, by common triple count {0: 748}
+size 7 normalized shapes without affine five, by common triple count {0: 16}
+size 8 normalized shapes without affine five, by common triple count {}
+residue 1 size 9 tested 6435 without affine six 3252 max common outside candidates 5
+residue 1 size 10 tested 5005 without affine six 1294 max common outside candidates 1
+residue 1 size 11 tested 3003 without affine six 287 max common outside candidates 0
+residue 1 size 12 tested 1365 without affine six 32 max common outside candidates 0
+residue 1 size 13 tested 455 without affine six 1 max common outside candidates 0
+residue 1 size 14 tested 105 without affine six 0 max common outside candidates None
+residue 5 size 9 tested 6435 without affine six 3252 max common outside candidates 6
+residue 5 size 10 tested 5005 without affine six 1294 max common outside candidates 1
+residue 5 size 11 tested 3003 without affine six 287 max common outside candidates 0
+residue 5 size 12 tested 1365 without affine six 32 max common outside candidates 0
+residue 5 size 13 tested 455 without affine six 1 max common outside candidates 0
+residue 5 size 14 tested 105 without affine six 0 max common outside candidates None
+17-subsets of first 23 positive odds, witnesses verified 100947
+PASS

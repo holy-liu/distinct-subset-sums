@@ -1,0 +1,17 @@
+n=6 q=20 q/2^n=0.312500000 valid
+n=8 q=76 q/2^n=0.296875000 valid
+n=10 q=300 q/2^n=0.292968750 valid
+n=12 q=1196 q/2^n=0.291992188 valid
+n=14 q=4780 q/2^n=0.291748047 valid
+n=16 q=19116 q/2^n=0.291687012 valid
+n=18 q=76460 q/2^n=0.291671753 valid
+n=20 q=305836 q/2^n=0.291667938 valid
+n=22 q=1223340 q/2^n=0.291666985 valid
+Presentation and determinant through 64, actual subset checks through 22: PASS
+3 {'graphs': 1, 'valid': 1, 'cycles': 1, 'common_vertex_blocks': 1, 'simple_SCCs': 1, 'balanced': 1}
+4 {'graphs': 8, 'valid': 3, 'cycles': 3, 'common_vertex_blocks': 3, 'simple_SCCs': 3, 'balanced': 1}
+5 {'graphs': 81, 'valid': 17, 'cycles': 27, 'common_vertex_blocks': 17, 'balanced': 3, 'simple_SCCs': 10}
+6 {'graphs': 1024, 'valid': 121, 'cycles': 260, 'common_vertex_blocks': 125, 'balanced': 8, 'simple_SCCs': 47, 'conflicts': 6, 'packings_of_two_or_more': 6, 'multiple_SCCs': 6}
+7 {'graphs': 15625, 'valid': 1004, 'cycles': 2905, 'common_vertex_blocks': 1013, 'balanced': 18, 'simple_SCCs': 268, 'conflicts': 83, 'packings_of_two_or_more': 83, 'multiple_SCCs': 62}
+8 {'graphs': 279936, 'valid': 9722, 'cycles': 36710, 'common_vertex_blocks': 9311, 'balanced': 51, 'simple_SCCs': 1822, 'conflicts': 1424, 'packings_of_two_or_more': 1484, 'multiple_SCCs': 708}
+PASS

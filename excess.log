@@ -1,0 +1,5 @@
+n 2 loopless, parallel allowed, all cuts {'graphs': 1, 'cuts': 2, 'subset_cuts': 1}
+n 3 loopless, parallel allowed, all cuts {'graphs': 8, 'cuts': 29, 'subset_cuts': 40}
+n 4 loopless, parallel allowed, all cuts {'graphs': 180, 'cuts': 1207, 'subset_cuts': 3303}
+n 5 loopless, parallel allowed, all cuts {'graphs': 8032, 'cuts': 101009, 'subset_cuts': 487426}
+PASS
